@@ -1,10 +1,13 @@
 # flutter_application_1
 
-A new Flutter project.
+Projeto desenvolvido pela estudante Raíssa Fideles Da Luz, sob orientação do professor Vinícius Bortolini (SIAP - 1279203)
+Na pasta pdf contem os prints do projeto.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+O projeto tem como objetivo ser um closet virtual, tendo funções reais para o dia a dia, como a escolha de composições de roupa.
+Juntamente com funcionalidades que permitem utilizar "IA" para auxiliar nas composições.
+
 
 A few resources to get you started if this is your first Flutter project:
 
@@ -15,3 +18,4 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
